@@ -1,6 +1,6 @@
 # Utkarsh Tiwari — Developer Portfolio
 
-Personal portfolio website for **Utkarsh Tiwari** — Full-Stack Developer, Startup Founder (OnlyStudents), Registered Patent Holder, and Computer Science & Engineering undergraduate at Chandigarh University.
+Portfolio of Utkarsh Tiwari.
 
 Built with **Vite**, **Tailwind CSS v4**, **GSAP** (ScrollTrigger & SplitText), and **Lenis** smooth scrolling.
 
