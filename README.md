@@ -26,4 +26,3 @@ pnpm run preview
 ## Contact
 
 - Email: [utkarshtiwarihappy2014@gmail.com](mailto:utkarshtiwarihappy2014@gmail.com)
-- Phone: +91 76676 39676
